@@ -7,7 +7,8 @@
 **Install:** download `DungiLog.exe` from [Releases](https://github.com/swbins/dungilog/releases/latest) (Windows 10/11, single file, no installer). winget: coming soon (submission pending review).
 
 - **Six drafts at once** — Naver Blog, Naver Cafe, Instagram, Threads, TikTok, YouTube Shorts, with `[photo n]` placeholders
-- **Sponsored-review tracking** — paste the brand's brief to fill required keywords, tags, links and deadlines; the disclosure line is added by the app
+- **Sponsored-review tracking** — paste the brand's brief to fill required keywords, tags, links and deadlines; the disclosure line is added by the app. A month calendar shows applications, visits, deadlines and expected payments
+- **Growth tracker** — keep the keywords you want to write for, note search positions and views yourself, and see which posts to follow up. No ranking or income promises
 - **Income ledger** — payments and product values, Excel export for tax filing
 - **Your voice** — learns sentence length, endings and emoji habits from a few of your own posts
 - **"AI-ish" check without AI** — flags clichés, repeated endings and repeated emoji
@@ -41,7 +42,8 @@ Free. No API key — AI is optional (a bundled local model, or a Claude Code / C
 ## 할 수 있는 것
 
 - **메모 · 사진 → 6곳 글 초안 한 번에** — 사진 자리 `[사진 1]` 까지 잡아 줌, 쇼츠는 제목 · 설명 · 태그 · 고정 댓글 네 칸, 말로 다듬기(「가격 얘기를 앞으로」)
-- **체험단 · 협찬 · 공구** — 업체 안내문을 붙여 넣으면 필수 키워드 · 태그 · 링크 · 마감이 채워짐, 마감 D-day, 협찬 표기 문구는 앱이 넣음
+- **체험단 · 협찬 · 공구** — 업체 안내문을 붙여 넣으면 필수 키워드 · 태그 · 링크 · 마감이 채워짐, 마감 D-day, 협찬 표기 문구는 앱이 넣음. 신청 · 선정 발표 · 방문 · 마감 · 입금 예정을 한 달 달력으로, 예약 · 마감 미루기 · 입금 문의 글도 골라 복사
+- **키우기** — 쓸 키워드를 담아 글로 쓰고, 네이버에서 본 순위와 조회수를 적으면 나아졌는지 · 어떤 글을 이어 쓸지 보여 줌. 유튜브 수익 조건까지 남은 양, 한 달 목표, 업체에 보낼 소개서 PDF. 순위와 수익을 보장하지는 않아요
 - **장부** — 받은 돈 · 물품 가액 기록, 세금용 엑셀(종합소득세 신고 준비용)
 - **내 말투** — 내가 쓴 글 몇 개로 문장 길이 · 끝맺음 · 이모지 습관을 따라 씀
 - **AI 티 점검** — 뻔한 표현 · 같은 끝맺음 · 반복 이모지를 AI 없이 짚어 줌
@@ -49,7 +51,9 @@ Free. No API key — AI is optional (a bundled local model, or a Claude Code / C
 - **폰에서 쓰기** — 같은 와이파이에서 QR + 6자리 PIN
 - **육아 기록(선택)** — 성장 기록 · 나란히 비교 카드 · 예방접종 일정 · 월간 앨범 PDF, 아이마다 생일로 개월 수 계산
 
-![나란히 비교 카드](images/twins-card.png)
+![키우기 — 키워드 순위와 글 조회수](images/rise.png)
+
+화면 속 업체 · 글 · 숫자는 모두 견본입니다.
 
 ## AI 는 고를 수 있어요
 

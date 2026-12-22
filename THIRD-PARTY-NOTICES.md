@@ -10,8 +10,9 @@
 | Pillow | MIT-CMU (HPND) | 함께 들어가는 libjpeg-turbo(IJG · BSD-3) · libpng(PNG) · libtiff · libwebp(BSD-3) · FreeType(FreeType License 를 고름) · Little CMS(MIT) · OpenJPEG(BSD-2) · HarfBuzz(MIT) 등 — 전문은 Pillow 의 LICENSE 에 모두 있음 |
 | pi-heif (아이폰 HEIC 사진 읽기) | BSD-3-Clause · 묶인 libheif 1.18 · libde265 1.0 은 **LGPLv3** | 읽기 전용(인코더 x265 없음). 따로 된 DLL 로 들어가 바꿔 끼울 수 있음. 소스: https://github.com/strukturag/libheif · https://github.com/strukturag/libde265 · LGPL·GPL 전문 함께 묶음 |
 | PyInstaller 부트로더 | GPL-2.0 + 부트로더 예외(배포 허용) | https://github.com/pyinstaller/pyinstaller/blob/develop/COPYING.txt |
+| Sunflower Medium 글꼴 (책등·큰 제목·주 단추) | SIL Open Font License 1.1 | © The Sunflower Project Authors. 한글 2,350자 부분 집합(sunflower-medium-ks.woff2)을 앱이 직접 내줌 · 전문 licenses/sunflower-OFL.txt |
 
-외부 글꼴·스크립트(CDN)는 쓰지 않습니다 — 화면은 PC 에 깔린 글꼴만 쓰고, QR 그리기·오르골 소리는 직접 만든 코드입니다.
+외부 글꼴·스크립트(CDN)는 쓰지 않습니다 — 화면은 앱에 든 Sunflower(위 표)와 PC 에 깔린 글꼴만 쓰고, QR 그리기·오르골 소리는 직접 만든 코드입니다.
 AI 프로그램(Ollama · Claude Code · Codex · Gemini CLI)은 둥이로그에 들어 있지 않습니다. 쓰려면 사용자가 직접 설치합니다.
 「무료 AI 고르기」의 추천 모델(gemma4:e4b · gemma4:e2b, Apache-2.0)도 앱에 묶지 않습니다 — 사용자가 고르면 이 PC 의 Ollama 가 직접 받습니다.
 Ollama 가 없는 PC 에서는 사용자가 「받기」를 누를 때 앱이 llama.cpp 의 llama-server(MIT, © The ggml authors, github.com/ggml-org/llama.cpp)와
